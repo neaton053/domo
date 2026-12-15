@@ -158,7 +158,7 @@
           <p id="absalomStation" class="cursor logOption clickable">ABSALOM STATION</p>
           <p id="driftRock" class="logOption clickable">DRIFT ROCK</p>
           <p id="castrovel" class="logOption clickable">CASTROVEL</p>
-          <p id="???" class="logOption">????</p>
+          <p id="???" class="logOption clickable" onclick="mystery()">????</p>
           <div id="logMessage" class="clickable logMessageViewer">
             <span id="convertHint" style="display: none;">(Click to Convert to Common):</span>
             <div id="logMessageTemplate"></div>
@@ -421,6 +421,14 @@
   </template>
 
   <script>
+    var mysteryCount = 10;
+      function mystery(){
+          mysteryCount--;
+          if (mysteryCount <= 0) {
+              mysteryCount = 10;
+              alert("Eom ic ana?");
+          }
+      }
     (function () {
 
       var lines = Array.prototype.slice.call(document.querySelectorAll(".container p"));
